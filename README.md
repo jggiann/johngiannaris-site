@@ -1,4 +1,3 @@
 # johngiannaris.com
 
-- `/` resume site
-- `/job-search/` Job Search Ledger dashboard (reads `applications.json`)
+Job Search Ledger dashboard with a resume tab. `index.html` reads `applications.json`.
