@@ -654,7 +654,7 @@ function hideTip(){tip.style.opacity=0}
 const addDays=(d,n)=>{const t=new Date(d+'T12:00:00');t.setDate(t.getDate()+n);return t.toISOString().slice(0,10)};
 const fmtD=d=>{const t=new Date(d+'T12:00:00');return t.toLocaleDateString('en-US',{month:'short',day:'numeric'})};
 const fmtDW=d=>{const t=new Date(d+'T12:00:00');return t.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})};
-function opts(id,k,all){const vals=[...new Set(ALL.map(r=>r[k]))].sort();$(id).innerHTML=`<option value="">${all}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('')}
+function opts(id,k,all){const vals=[...new Set(ALL.map(r=>r[k]))].filter(v=>v!=null&&v!=='').sort();$(id).innerHTML=`<option value="">${all}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('')}
 function range(){const v=$('#f-range').value;if(v==='all')return[FIRST,LAST];if(v==='custom')return[$('#f-from').value||FIRST,$('#f-to').value||LAST];return[addDays(LAST,1-+v),LAST]}
 function filt(ignoreSt){const [a,b]=range(),st=$('#f-st').value,f={ch:$('#f-ch').value,ln:$('#f-ln').value,m:$('#f-m').value,ro:$('#f-ro').value,hc:$('#f-hc').value,w:$('#f-w').value,at:$('#f-at').value};
   return ALL.filter(r=>r.d>=a&&r.d<=b&&Object.entries(f).every(([k,v])=>v===''||String(r[k])===v)&&(!extra||String(r[extra.k])===extra.v)&&(ignoreSt||(st==='sent'?r.st!=='Not sent':r.st===st)))}
@@ -851,7 +851,7 @@ document.querySelectorAll('.tki').forEach(i=>{const tx=()=>esc(i.nextElementSibl
 document.querySelectorAll('.tab').forEach((t,i,all)=>{t.onclick=()=>{show(t.dataset.p,1);window.scrollTo({top:0});document.querySelector('.panel').scrollTop=0};t.onkeydown=e=>{const d=(e.key==='ArrowDown'||e.key==='ArrowRight')?1:(e.key==='ArrowUp'||e.key==='ArrowLeft')?-1:0;if(d){const n=all[(i+d+all.length)%all.length];n.focus();n.click()}}});
 {let p=location.hash.slice(1);if(!p){try{p=localStorage.getItem('ledger-tab')||''}catch(e){}}show(p||'overview')}
 
-fetch('applications.json').then(r=>r.json()).then(d=>{ALL=d.filter(r=>r.d>=FIRST);
+fetch('applications.json').then(r=>r.json()).then(d=>{ALL=d.filter(r=>r.d>=FIRST).map(r=>r.at==='Global Work AI (site unknown)'?{...r,at:null}:r);
   opts('#f-ch','ch','All channels');opts('#f-ln','ln','All lanes');opts('#f-m','m','All methods');opts('#f-ro','ro','All role types');opts('#f-w','w','All workplaces');opts('#f-at','at','All sites');
   $('#sub').textContent='859 records · data as of Dec 4, 2:25 PM ET';
   document.querySelectorAll('.filters select,.filters input').forEach(e=>e.onchange=()=>{const c=$('#f-range').value==='custom';$('#l-from').hidden=!c;$('#l-to').hidden=!c;render()});
