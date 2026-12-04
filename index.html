@@ -682,7 +682,7 @@ function kpis(R){const s=R.filter(r=>r.st!=='Not sent'),iv=s.filter(r=>r.st==='I
   $('#kpis').innerHTML=[
    ['send','Applications sent',s.length.toLocaleString(),`${(s.length/Math.max(1,days.length)).toFixed(0)} a day on average`,spark(sentD,'var(--rj)'),''],
    ['reply','Replies',iv+rj,`${rate.toFixed(1)}% reply rate · by day received`,spark(ansD,'var(--rj)'),''],
-   ['cal','Days on the market',Math.max(0,Math.floor((new Date(new Date().toDateString())-new Date('2026-10-08'+'T00:00:00'))/864e5)),`since first application, ${fmtD('2026-10-08')}`,'','sm'],
+   ['cal','Days on the market',Math.max(0,Math.floor((new Date(new Date().toDateString())-new Date('2026-11-07T00:00:00'))/864e5)),'since Nov 7, day after last day of work','','sm'],
    ['clock','Avg days to reply',avg==null?'–':avg.toFixed(1),md==null?'':`median ${md.toFixed(1)} days`,'','sm'],
    ['star','Interviews',iv,`${s.length?(100*iv/s.length).toFixed(1):0}% of sent`,'','hot sm']
   ].map(([k,l,v,x,sp,c])=>`<div class="tile ${c}"><div class="th">${icon(k)}<span>${l}</span></div><b>${v}</b><div class="tf"><span>${esc(x)}</span>${sp}</div></div>`).join('');
