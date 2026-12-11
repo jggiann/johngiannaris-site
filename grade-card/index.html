@@ -109,20 +109,31 @@ ul{margin:0;padding-left:20px;display:grid;gap:8px}
  table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{border:0;padding:3px 0}}
 </style>
 <style id="sh-css">
-.sh{position:relative;z-index:50;height:52px;background:#0b1f4b;color:#fff;display:flex;align-items:center;gap:28px;padding:0 24px;font:600 15px/1 "Red Hat Text",system-ui,sans-serif;box-sizing:border-box}
+.sh{position:relative;z-index:15;height:52px;background:#0b1f4b;color:#fff;display:flex;align-items:center;gap:28px;padding:0 24px;font:600 15px/1 "Red Hat Text",system-ui,sans-serif;box-sizing:border-box}
 .sh a{color:#fff;text-decoration:none}
 .sh .nm{font:800 18px/1 "Red Hat Display","Red Hat Text",system-ui,sans-serif;letter-spacing:-.01em;white-space:nowrap}
-.sh nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-.sh nav a{flex:none;padding:0 12px;height:52px;display:flex;align-items:center;white-space:nowrap;opacity:.82;border-bottom:3px solid transparent;border-top:3px solid transparent;box-sizing:border-box}
-.sh nav a:hover{opacity:1}
-.sh nav a[aria-current=page]{opacity:1;border-bottom-color:#f97316}
+.sh nav{display:flex;gap:4px;margin-left:auto;height:100%}
+.sh nav>a,.sh .ddb{flex:none;padding:0 14px;height:100%;display:flex;align-items:center;gap:6px;white-space:nowrap;color:#fff;opacity:.85;border:0;border-bottom:3px solid transparent;border-top:3px solid transparent;box-sizing:border-box;background:none;font:inherit;cursor:pointer}
+.sh nav>a:hover,.sh .ddb:hover,.sh .dd.open .ddb{opacity:1}
+.sh [aria-current=page]{opacity:1;border-bottom-color:#f97316}
+.sh .dd{position:relative;height:100%}
+.sh .ddb svg{transition:transform .15s}.sh .dd.open .ddb svg{transform:rotate(180deg)}
+.sh .menu{display:none;position:absolute;right:0;top:100%;min-width:260px;background:#fff;color:#0c1630;border-radius:8px;box-shadow:0 14px 34px -10px rgba(11,31,75,.45);padding:6px;border:1px solid #dde2ec}
+.sh .dd.open .menu{display:block}
+.sh .menu a{display:block;color:#0c1630;padding:11px 12px;border-radius:5px;font-size:14.5px;line-height:1.25}
+.sh .menu a:hover,.sh .menu a:focus{background:#eef1f7;outline:none}
+.sh .menu a[aria-current=page]{color:#c2410c;border:0}
+.sh .menu a.all{border-top:1px solid #dde2ec;margin-top:4px;padding-top:12px;color:#56607a;font-size:13.5px}
 @media(min-width:1000px) and (min-height:600px){.shell{height:calc(100dvh - 52px)!important}.side{height:calc(100dvh - 52px - 28px)}}
-@media(max-width:700px){.sh{height:auto;flex-wrap:wrap;gap:2px;padding:12px 12px 0}.sh .nm{font-size:17px}.sh nav{margin-left:-8px;width:calc(100% + 8px)}.sh nav a{height:42px;padding:0 8px;font-size:14px}}
+@media(max-width:700px){.sh{gap:10px;padding:0 6px 0 12px}.sh .nm{font-size:16px}.sh nav>a,.sh .ddb{padding:0 10px;font-size:14.5px}.sh .menu{min-width:230px}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@600&display=swap">
 
+
+
+
 </head><body>
-<header class="sh" id="sh"><a class="nm" href="../">John Giannaris</a><nav aria-label="Site"><a href="../#about" data-sh="about">About</a><a href="../#projects" data-sh="projects">Projects</a><a href="../ledger/" data-sh="ledger">Job Search Ledger</a><a href="../grade-card/" data-sh="grade" aria-current="page">Employer Hiring Grade Card</a></nav></header>
+<header class="sh" id="sh"><a class="nm" href="../">John Giannaris</a><nav aria-label="Site"><a href="../#about" data-sh="about">About</a><div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-haspopup="true" data-sh="projects" aria-current="page">Projects<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="menu"><a href="../ledger/" data-sh="ledger">Job Search Ledger</a><a href="../grade-card/" data-sh="grade" aria-current="page">Employer Hiring Grade Card</a><a class="all" href="../#projects" data-sh="all">See all projects</a></div></div></nav></header>
 <header class="band">
 <h1 id="hl">Twenty employers, graded on how they treat job applicants. 17 of 20 score C or worse.</h1>
 <p><b>Scope: data and analytics jobs only.</b> First draft, updated 12/11/2026, built from 483 current US data and analytics postings on each company's own careers site, plus John Giannaris's 160 applications to these companies. Tap a logo for that employer's scorecard; hover any letter for the numbers behind it.</p>
@@ -248,4 +259,5 @@ const tabs=[...document.querySelectorAll('.tab')];
 function go(p){if(!document.getElementById('p-'+p))p='card';tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.p===p));['card','how','plat','emp','data'].forEach(k=>document.getElementById('p-'+k).hidden=k!==p);hide()}
 tabs.forEach(t=>t.onclick=()=>{go(t.dataset.p);try{history.replaceState(null,'','#'+t.dataset.p)}catch(e){}});
 addEventListener('hashchange',()=>go(location.hash.slice(1)));go(location.hash.slice(1)||'card');
-}</script><script data-goatcounter="https://johngiannaris.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
+}</script><script data-goatcounter="https://johngiannaris.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script id="sh-js">{const d=document.querySelector('.sh .dd'),b=d.querySelector('.ddb');let hv=0;const set=o=>{d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};b.addEventListener('click',e=>{e.stopPropagation();set(Date.now()-hv<700?true:!d.classList.contains('open'))});d.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches){set(true);hv=Date.now()}});d.addEventListener('mouseleave',()=>{if(matchMedia('(hover:hover)').matches)set(false)});document.addEventListener('click',e=>{if(!d.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.classList.contains('open')){set(false);b.focus()}});d.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>set(false)))}</script>
+</body></html>
