@@ -934,7 +934,7 @@ function go(){
  const rep=[...ch.querySelectorAll('section.card')].find(c=>/Repeat applications by company/.test(c.textContent));
  const hm=[...ch.querySelectorAll('section.card')].find(c=>/Applications by day and time sent/.test(c.textContent));
  const sz=card('[data-brk="sz"]'),sec=card('[data-brk="sec"]');
- if(rep&&sz)rep.replaceWith(sz);if(hm&&sec)hm.replaceWith(sec);
+ if(rep&&sz){rep.before(sz);rep.style.display='none'}if(hm&&sec){hm.before(sec);hm.style.display='none'}
  if(false){
   const day=document.getElementById('c-day').closest('section.card'),ring=document.querySelector('.ringc');
   const src=document.createElement('section');src.className='card';src.id='nv-src';
@@ -949,7 +949,7 @@ function go(){
    W.map(w=>'<div style="flex:1;text-align:center"><div style="font-size:12px;color:#5b6475">'+(w[1]==null?'':w[1])+'</div><div style="height:'+(w[1]==null?0:w[1]/260*85)+'px;background:#c9cfdb;border-radius:4px 4px 0 0"></div><div style="height:26px;display:flex;justify-content:center;gap:3px;align-items:center">'+'<i style="width:10px;height:10px;border-radius:50%;background:#e8590c;display:inline-block"></i>'.repeat(w[2])+'</div><div style="font-size:12px;color:#5b6475">'+w[0]+(w[1]==null?'<br>scheduled':'')+'</div></div>').join('')+'</div>';
   day.style.display='none';ring.style.display='none';day.after(src);src.after(wk);
  }
- const rp=document.getElementById('p-response');const gs=rp.querySelectorAll(':scope > .grid');if(gs[1])gs[1].remove();
+ const rp=document.getElementById('p-response');const gs=rp.querySelectorAll(':scope > .grid');if(gs[1])gs[1].style.display='none';
  for(const k in DEF){const a=document.querySelector('#p-'+k+' .pgh .ans');const h=document.querySelector('#p-'+k+' .pgh');if(h&&!h.nextElementSibling?.classList.contains('def')){const p=document.createElement('p');p.className='def';p.innerHTML=DEF[k];h.after(p)}}
  [...document.querySelectorAll('aside *, nav *, .side *')].filter(e=>e.children.length===0&&/Tsenta credits/.test(e.textContent)).forEach(e=>{let b=e;for(let i=0;i<3&&b.parentElement&&!/About the data/.test(b.parentElement.textContent);i++)b=b.parentElement;b.style.display='none'});
 }
@@ -998,11 +998,9 @@ main.panel{background:rgba(255,255,255,.18)!important}
 d.innerHTML='<span class="lab">962 sent</span><div class="ob" role="img" aria-label="780 no reply, 179 rejected, 3 interviews"><i style="flex:780;background:#9aa3b5">780 no reply · 81%</i><i style="flex:179;background:#1e3a8a">179 rejected · 19%</i><i style="flex:12;background:#ea580c;padding:0" title="3 interviews"></i></div><span class="def2"><b>Reply rate</b> = share that got any email back (rejection or interview invite). <b>4 in 5 got no reply at all.</b> Orange = 3 interviews (0.3%).</span>';
 h.after(d)})}
 document.addEventListener('DOMContentLoaded',()=>setTimeout(run,150));setTimeout(run,900);})();
-</script><style>#p-overview .pgh{position:relative;padding-right:300px;min-height:64px}#p-overview .pgh>.tile.domt{position:absolute;right:0;top:0;width:280px;display:grid!important;padding:8px 14px}
+</script><style>#p-overview .pgh{display:grid!important;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;align-items:start}#p-overview .pgh>h2{grid-column:1;grid-row:1}#p-overview .pgh>.ans{grid-column:1;grid-row:2}#p-overview .pgh>.tile.domt{grid-column:2;grid-row:1/3;position:static!important;width:auto!important;display:grid!important;padding:8px 14px}
 #p-overview .pgh>.tile.domt{grid-template-columns:1fr auto;align-items:center;gap:0 12px!important;padding:8px 14px!important}#p-overview .domt .th{grid-column:1;grid-row:1}#p-overview .domt .tf{grid-column:1;grid-row:2;font-size:11.5px}#p-overview .domt>b{grid-column:2;grid-row:1/3;font-size:34px!important}#p-overview .domt .ic{width:22px!important;height:22px!important}#p-overview .domt .ic svg{width:13px;height:13px}#p-overview .domt *{min-height:0}</style>
-<script>(function(){function run(){const p=document.querySelector('#p-overview');if(!p||p.querySelector('.domt'))return;const t=p.querySelectorAll('.tiles.ov5>.tile')[2];if(!t||!t.querySelector('b')||!t.querySelector('b').textContent.trim())return setTimeout(run,200);
-t.classList.add('domt');p.querySelector('.pgh').appendChild(t)}
-document.addEventListener('DOMContentLoaded',()=>setTimeout(run,200));setTimeout(run,1000);})();</script><style id="kpi2">
+<style id="kpi2">
 #p-overview .tiles.ov5{grid-template-columns:1.7fr 1.7fr 1fr 1fr!important}
 #p-overview .tiles.ov5>.tile{display:grid!important;grid-template-columns:auto 1fr;grid-template-rows:auto auto 1fr;column-gap:12px;row-gap:2px;align-items:end;padding:10px 14px!important}
 #p-overview .tiles.ov5>.tile>.th{grid-column:1/-1;grid-row:1}
@@ -1013,8 +1011,14 @@ document.addEventListener('DOMContentLoaded',()=>setTimeout(run,200));setTimeout
 #p-overview .tiles.ov5>.tile.sm{grid-template-rows:auto auto;align-content:start}
 </style>
 <style>#p-overview .tiles.ov5>.tile.sm .x3{grid-column:1/-1;grid-row:3;font-size:12px;color:var(--mut);border-top:1px solid rgba(20,32,80,.1);padding-top:6px;margin-top:8px;line-height:1.3}#p-overview .tiles.ov5>.tile.hot .x3{color:#fff;border-top-color:rgba(255,255,255,.35)}</style>
-<script>(function(){function run(){const t=document.querySelectorAll('#p-overview .tiles.ov5>.tile.sm');if(t.length<2)return setTimeout(run,200);if(t[0].querySelector('.x3'))return;
-const a=document.createElement('div');a.className='x3';a.textContent='91% of replies came within 14 days';t[0].appendChild(a);
-const b=document.createElement('div');b.className='x3';b.textContent='SysLogic · Marzetti · Ursa Health';t[1].appendChild(b)}
-document.addEventListener('DOMContentLoaded',()=>setTimeout(run,250));setTimeout(run,1100);})();</script>
+
 <style>@media(max-width:760px){#p-overview .pgh{padding-right:0!important;min-height:0}#p-overview .pgh>.tile.domt{position:static!important;width:auto!important;order:4;flex-basis:100%;margin-top:8px}#p-overview .tiles.ov5{grid-template-columns:1fr 1fr!important}#p-overview .tiles.ov5>.tile>.tf>span{grid-column:1/-1;grid-row:auto}#p-overview .tiles.ov5>.tile>b{font-size:26px!important}}</style>
+<style>@media(max-width:760px){#p-overview .pgh{grid-template-columns:1fr!important}#p-overview .pgh>.tile.domt{grid-column:1!important;grid-row:3!important}}</style>
+<script>(function(){
+function fix(){const k=document.getElementById('kpis');if(!k)return;const p=document.getElementById('p-overview'),h=p.querySelector('.pgh');
+const tiles=[...k.children];const f=re=>tiles.find(x=>re.test((x.querySelector('.th')||x).textContent));
+const dm=f(/Days on the market/);if(dm){const old=h.querySelector('.domt');if(old)old.remove();dm.classList.add('domt');h.appendChild(dm)}
+const add=(t,txt)=>{if(t&&!t.querySelector('.x3')){const d=document.createElement('div');d.className='x3';d.textContent=txt;t.appendChild(d)}};
+add(f(/Avg days to reply/),'91% of replies came within 14 days');add(f(/Interviews/),'SysLogic · Marzetti · Ursa Health')}
+function init(){const k=document.getElementById('kpis');if(!k)return setTimeout(init,100);fix();new MutationObserver(()=>fix()).observe(k,{childList:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();</script><style id="short">@media(min-width:761px) and (max-height:860px){main.panel{overflow-y:auto!important}main.panel .page{height:auto!important;max-height:none!important;overflow:visible!important}main.panel .page .grid{flex:none!important;min-height:0}main.panel .page .card{min-height:240px}main.panel .fig,main.panel .fig.tall{min-height:190px!important}}</style>
