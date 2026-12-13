@@ -98,11 +98,40 @@ ul{margin:0;padding-left:20px;display:grid;gap:8px}
 #md .mr{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;align-items:start;padding:7px 0;border-top:1px solid var(--rule);font-size:14px}#md .mr:first-of-type{border-top:0}
 #md .mr .g{cursor:default;margin-top:1px}#md .mr b{display:block}#md .mr p{margin:2px 0 0}#md .mr .fx{color:var(--mut);font-size:13px}#md .mr .fx b{display:inline;color:var(--ink)}#md .mr div span{color:var(--mut);font-size:13px}
 @media(max-width:600px){#md .mh .big{width:48px;height:48px;font-size:24px}#md .kn{grid-template-columns:repeat(2,minmax(0,1fr))}#md .ml{width:72px;height:40px}}
+.gscroll{max-height:min(70vh,640px);overflow:auto;border:1px solid var(--rule);border-radius:12px}.gscroll .gt thead{position:sticky;top:0;z-index:3}.gscroll .gt thead th{background:var(--panel)}.gscroll .gt thead tr.stg th{background:color-mix(in srgb,var(--rj) 8%,var(--panel))}.gscroll .gt thead th:first-child{z-index:4}
+.alli{width:104px;padding:8px 6px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);gap:4px}.alli .kn{font-size:11px;line-height:1.2;color:var(--ink);font-weight:600;min-height:27px;display:flex;align-items:center}.alli .ks{font-size:12px;font-weight:600;color:var(--ink)}.alli .kr{font-size:10.5px;color:var(--mut)}.allo{gap:5px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);padding:8px 6px;margin-right:16px}.allo .ks{font-size:13px;font-weight:700}.allo .kr{font-size:11px;color:var(--mut)}.allr{gap:10px}
+.kpi{display:grid;grid-template-columns:200px minmax(0,1fr);gap:12px;margin-bottom:18px;align-items:stretch}
+.kpi [data-d]{cursor:help}
+.kc-A{--kc:#15803d}.kc-B{--kc:#65a30d}.kc-C{--kc:#ca8a04}.kc-D{--kc:#ea580c}.kc-F{--kc:#dc2626}
+.khero,.kc{background:var(--panel);border:1px solid var(--rule);border-radius:14px;box-shadow:0 1px 2px rgba(12,22,48,.06),0 4px 14px rgba(12,22,48,.05);position:relative;overflow:hidden}
+.khero::before,.kc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--kc)}
+.khero{padding:12px 14px 12px 16px;display:flex;flex-direction:column;flex:1}
+.kc{padding:10px 10px 10px 13px;display:flex;flex-direction:column;min-width:0;height:100%;box-sizing:border-box}
+.kl{font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);line-height:1.2;min-height:26px}
+.khero .kl{min-height:0;font-size:11px}.ksub{font-size:13px;color:var(--ink);font-weight:600;margin-top:2px}
+.kmain{display:flex;align-items:baseline;gap:6px;margin:4px 0 7px}
+.kL{font-size:28px;font-weight:800;line-height:1;color:var(--kc);letter-spacing:-.02em}
+.khero .kL{font-size:40px}.khero .kmain{margin:4px 0 7px}
+.ksc{white-space:nowrap;font-size:15px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}.ksc small{font-size:12px;font-weight:500;color:var(--mut)}
+.khero .ksc{font-size:19px}
+.kbar{height:6px;border-radius:99px;background:color-mix(in srgb,var(--rule) 70%,transparent);overflow:hidden}.kbar i{display:block;height:100%;border-radius:99px;background:var(--kc)}
+.krg{font-size:10.5px;color:var(--mut);margin-top:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kdist{display:flex;gap:2px;height:16px;margin-top:8px}
+.kd{display:flex;align-items:center;justify-content:center;border-radius:3px;font-size:10px;font-weight:700;color:#fff;background:var(--kc);min-width:0;white-space:nowrap;overflow:hidden}.kd.kc-B,.kd.kc-C{color:#1f1a00}
+.kd[style*="flex:0"]{display:none}
+.kdl{display:none}
+.kgroups{display:grid;grid-template-columns:3fr 2fr 3fr;gap:12px;min-width:0;align-items:stretch}
+.kgrp{min-width:0;display:flex;flex-direction:column}.kgh{font-size:11.5px;font-weight:700;color:var(--ink);margin:0 0 6px;padding-bottom:5px;border-bottom:2px solid var(--rule);text-align:center}
+.kgrid{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;flex:1}
+
+.kpi{grid-template-columns:1fr!important}.khero{flex-direction:row;align-items:center;gap:22px;flex-wrap:wrap;padding:14px 20px 14px 22px}.khero .ksub{min-height:0;font-size:12px}.khero .kmain{margin:0}.khero .kL{font-size:40px}.khero .ksc{font-size:20px}.khero .kbar{flex:1;min-width:120px}.khero .krg{margin:0;font-size:12px}.khero .kdist{flex:1;min-width:160px;margin:0;height:20px}.khero .kd{font-size:11px}@media(max-width:900px){.kgroups{grid-template-columns:1fr}}@media(max-width:480px){.kgrid{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kx{margin-top:8px;padding-top:7px;border-top:1px solid var(--rule);display:grid;gap:3px}.kx div{display:grid;grid-template-columns:52px 1fr auto;align-items:baseline;gap:4px;font-size:11.5px}.kx span{font-size:9.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);font-weight:700}.kx b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kx em{font-style:normal;font-weight:700;color:var(--kc);font-variant-numeric:tabular-nums}
+.kc .kmain,.khero .kmain{margin-top:auto}.ksub{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);min-height:26px;line-height:1.2}.khero .kL{font-size:34px}.khero .ksc{font-size:17px}
 .allh{display:contents}
 .allc{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:12px 16px;margin-bottom:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start}
 .allo{display:flex;flex-direction:column;align-items:center;gap:4px;width:110px;text-align:center;padding-right:16px;border-right:2px solid var(--rule)}.allo h3{margin:0 0 2px;font-size:12px;color:var(--mut);font-weight:600}.allo .big{width:48px;height:48px;font-size:24px;border-radius:10px}.allo b{display:block;font-size:12px;line-height:1.2;font-weight:600}.allo small{color:var(--mut);font-size:11px}
 .alls{display:flex;flex-wrap:wrap;gap:10px 0}.allg{padding:0 18px;border-left:1px solid var(--rule)}.allg:first-child{border-left:0;padding-left:0}.allg h3{margin:0 0 6px;font-size:12px;color:var(--mut);font-weight:600;text-align:center}.allr{display:flex;gap:14px;flex-wrap:wrap}
-.alli{display:flex;flex-direction:column;align-items:center;gap:3px;width:84px;text-align:center}.alli span:last-child{font-size:11px;line-height:1.2;color:var(--mut)}
+.alli{display:flex;flex-direction:column;align-items:center;text-align:center}
 @media(max-width:700px){.allc{grid-template-columns:1fr}.allo{border-right:0;padding-right:0;width:100%;border-bottom:1px solid var(--rule);padding-bottom:10px}.allg{border-left:0;padding:8px 0 0;border-top:1px solid var(--rule);width:100%}.allg:first-child{border-top:0;padding-top:0}.allr{justify-content:center}}
 .flt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}.flt label{font-weight:600;font-size:14px}.flt select{font:500 14px Inter,sans-serif;padding:8px 10px;min-height:40px;border-radius:8px;border:1px solid var(--rule);background:var(--panel);color:var(--ink)}.flt .fs{color:var(--mut);font-size:12px}
 @media(max-width:900px){.grid,.k{grid-template-columns:1fr}}
@@ -142,7 +171,7 @@ ul{margin:0;padding-left:20px;display:grid;gap:8px}
 <button class="tab" role="tab" data-p="data" aria-selected="false">Data and limits</button>
 </div></header>
 <main>
-<section id="p-card"><div class="flt"><label for="ind">Industry</label><select id="ind"></select><span class="fs">Industry from SEC filings (public companies) or the company's own description.</span></div><div class="tiles" id="tiles"></div><div class="gc"><div class="tw"><table class="gt" id="gt"></table></div><div class="legend"><span class="g gA">A</span>best <span class="g gF">F</span>worst <span class="g gN">n/a</span>no data yet · tap a row for its scorecard · best overall at the top · * rough measure, about 80% accurate · † shown, not counted in Overall</div></div></section>
+<section id="p-card"><div class="flt"><label for="ind">Industry</label><select id="ind"></select><span class="fs">Industry from SEC filings (public companies) or the company's own description.</span></div><div class="tiles" id="tiles"></div><div class="gc"><div class="tw gscroll"><table class="gt" id="gt"></table></div><div class="legend"><span class="g gA">A</span>best <span class="g gF">F</span>worst <span class="g gN">n/a</span>no data yet · tap a row for its scorecard · best overall at the top · * rough measure, about 80% accurate · † shown, not counted in Overall</div></div></section>
 <section id="p-how" hidden><div class="card"><h2>What each grade measures</h2><p class="sub">Read across a row to see what earns each letter. <b>Overall</b> = weighted average of 7 grades (A = 4, B = 3, C = 2, D = 1, F = 0). Response time, specific feedback, pay range, autofill, apply without account and skills over tools count 15% each; current postings counts 10%. No single fix can carry the Overall. A grade with no data is skipped and the other weights scale up. Weights are John's call (12/10), informed by candidate surveys from Greenhouse, Monster, CareerPlug and SHRM. Cut-offs are a first-draft choice, not an industry standard.</p><div class="tw"><table class="rt" id="rules"></table></div></div></section>
 <section id="p-plat" hidden>
 <div class="tiles" id="ptiles"></div>
@@ -186,13 +215,15 @@ document.getElementById('gt').innerHTML=h;
 const fA=k=>G.filter(r=>r.g[k].g==='F').length;
 const tested=G.filter(r=>r.g.account.g);const T=[[`${G.filter(r=>r.g.account.g==='F').length} of ${tested.length}`,'tested make you create an account to apply'],['0 of 37','rejection emails said what in your background fell short'],[`${G.filter(r=>r.g.survey.g==='A').length} of ${G.length}`,'asked for your feedback on their process']];
 function STRIP(S,lab){const GPv={A:4,B:3,C:2,D:1,F:0},LT=x=>x>=3.5?'A':x>=2.5?'B':x>=1.5?'C':x>=0.5?'D':'F';
-const av=S.reduce((t,r)=>t+r.gpa,0)/S.length;
-let h=`<div class="allh"><div class="allo"><h3>Overall</h3><span class="g g${LT(av)} big" data-d="${lab}: average overall score ${av.toFixed(2)} of 4. ${S.filter(r=>r.overall==='A').length} A, ${S.filter(r=>r.overall==='B').length} B, ${S.filter(r=>r.overall==='C').length} C, ${S.filter(r=>r.overall==='D').length} D, ${S.filter(r=>r.overall==='F').length} F.">${LT(av)}</span><b>${lab}</b><small>avg ${av.toFixed(2)} of 4</small></div><div class="alls">`;
-for(const [hd,ks] of STAGES){h+=`<div class="allg"><h3>${hd}</h3><div class="allr">`;
- for(const [k] of ks){const gr=S.filter(r=>r.g[k].g);const m=gr.reduce((t,r)=>t+GPv[r.g[k].g],0)/gr.length;const cnt='ABCDF'.split('').map(l=>[l,gr.filter(r=>r.g[k].g===l).length]).filter(x=>x[1]).map(x=>x[1]+' '+x[0]).join(', ');
-  h+=`<div class="alli"><span class="g g${LT(m)}" tabindex="0" data-d="${esc(LAB[k][0])}, ${lab}: average ${m.toFixed(2)} of 4 across ${gr.length} graded (${cnt}).">${LT(m)}</span><span>${LAB[k][0]}</span></div>`}
+const RG={A:'3.50–4.00',B:'2.50–3.49',C:'1.50–2.49',D:'0.50–1.49',F:'below 0.50'};
+const av=S.reduce((t,r)=>t+r.gpa,0)/S.length,L0=LT(av);
+const srt=[...S].sort((x,y)=>y.gpa-x.gpa),hi=srt[0],lo=srt[srt.length-1];const dist='ABCDF'.split('').map(l=>[l,S.filter(r=>r.overall===l).length]);
+let h=`<div class="kgrp kov"><div class="kgh">Overall</div><div class="khero kc-${L0}" tabindex="0" data-d="${lab}: average overall score ${av.toFixed(2)} of 4. ${dist.filter(x=>x[1]).map(x=>x[1]+' '+x[0]).join(', ')}.${S.length>1?` Highest: ${hi.co} (${hi.overall}, ${hi.gpa.toFixed(2)}). Lowest: ${lo.co} (${lo.overall}, ${lo.gpa.toFixed(2)}).`:''}"><div class="ksub">${lab}</div><div class="kmain"><span class="kL">${L0}</span><span class="ksc">${av.toFixed(2)}<small> / 4</small></span></div><div class="kbar"><i style="width:${(av/4*100).toFixed(1)}%"></i></div><div class="krg">${L0} = ${RG[L0]}</div><div class="kdist">${dist.map(([l,n])=>`<span class="kd kc-${l}" style="flex:${n||0}" title="${n} ${l}">${n?l+' '+n:''}</span>`).join('')}</div><div class="kdl">Companies by overall grade</div></div></div><div class="kgroups">`;
+for(const [hd,ks] of STAGES){h+=`<div class="kgrp"><div class="kgh">${hd}</div><div class="kgrid">`;
+ for(const [k] of ks){const gr=S.filter(r=>r.g[k].g);const m=gr.reduce((t,r)=>t+GPv[r.g[k].g],0)/gr.length,Lm=LT(m);const cnt='ABCDF'.split('').map(l=>[l,gr.filter(r=>r.g[k].g===l).length]).filter(x=>x[1]).map(x=>x[1]+' '+x[0]).join(', ');
+  h+=`<div class="kc kc-${Lm}" tabindex="0" data-d="${esc(LAB[k][0])}, ${lab}: average ${m.toFixed(2)} of 4 across ${gr.length} graded (${cnt})."><div class="kl">${LAB[k][0]}</div><div class="kmain"><span class="kL">${Lm}</span><span class="ksc">${m.toFixed(2)}<small> / 4</small></span></div><div class="kbar"><i style="width:${(m/4*100).toFixed(1)}%"></i></div><div class="krg">${Lm} = ${RG[Lm]}</div></div>`}
  h+='</div></div>'}
-const el=document.getElementById('tiles');el.className='allc';el.innerHTML=h+'</div>';el.querySelectorAll('.g[data-d]').forEach(c=>{c.onmouseenter=()=>show(c);c.onfocus=()=>show(c);c.onclick=()=>show(c);c.onmouseleave=hide;c.onblur=hide})}
+const el=document.getElementById('tiles');el.className='kpi';el.innerHTML=h+'</div>';el.querySelectorAll('[data-d]').forEach(c=>{c.onmouseenter=()=>show(c);c.onfocus=()=>show(c);c.onclick=()=>show(c);c.onmouseleave=hide;c.onblur=hide})}
 const RULES=[['Before you apply',[
  ['Pay range listed','How tight is the posted range (top vs bottom), and does it say where offers start?','1.5x or tighter AND states typical starting pay','1.5x or tighter, or one exact number','1.5x to 2x','wider than 2x','no pay listed','Postings','Each posting is graded, then averaged. Based on Payscale guidance (±10–20% around a good-faith number), WSU trust study, Cornell study on starting-pay context.'],
  ['Current postings','Share of postings up more than 60 days','5% or less','10% or less','20% or less','35% or less','more than 35%','Postings',''],
