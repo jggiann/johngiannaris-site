@@ -1073,14 +1073,15 @@ g+='</svg>';$('lv-week').innerHTML=g;})();
 $('lv-h1').textContent='My busiest application week (261 sent) brought 8 viewers';
 // daily chart
 (function(){const ev={};LV.posts.forEach(p=>{if(p.pv!=null)(ev[p.d]=ev[p.d]||[]).push('Post: '+(p.d==='2026-12-10'?'Ford post':p.d==='2026-12-11'?'Grade Card':p.d==='2026-12-09'?'Week 2':'post'))});LV.events.forEach(e=>(ev[e.d]=ev[e.d]||[]).push('223 messages sent'));
-const w=540,h=205,pl=30,pr=8,pt=18,pb=44,n=D.length,cw=(w-pl-pr)/n,max=50,y=v=>pt+(h-pt-pb)*(1-v/max);
+const w=540,h=205,pl=30,pr=8,pt=18,pb=44,n=D.length,cw=(w-pl-pr)/n,max=Math.max(50,Math.ceil(Math.max(...D.map(z=>z.v))/25)*25),y=v=>pt+(h-pt-pb)*(1-v/max);
 let g='<svg viewBox="0 0 '+w+' '+h+'" width="100%" role="img" aria-label="Profile viewers per day">';
 for(let t=0;t<=max;t+=25){g+='<line x1="'+pl+'" x2="'+(w-pr)+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="var(--rule,#e3e7ef)"/><text x="'+(pl-6)+'" y="'+(y(t)+4)+'" text-anchor="end">'+t+'</text>';}
 D.forEach((r,i)=>{const cx=pl+i*cw+cw/2,bw=cw*0.55,hot=r.v>=35;
  g+='<rect x="'+(cx-bw/2)+'" y="'+y(r.v)+'" width="'+bw+'" height="'+(y(0)-y(r.v))+'" rx="3" fill="'+'var(--rj,#1e3a8a)'+'"/>';
- g+='<text class="vl" x="'+cx+'" y="'+(y(r.v)-6)+'" text-anchor="middle">'+r.v+(r.partial?'*':'')+'</text>';
- g+='<text x="'+cx+'" y="'+(h-pb+14)+'" text-anchor="middle">'+dw(r.d)+' '+md(r.d)+'</text>';
- (ev[r.d]||[]).forEach((t,k)=>{g+='<text class="ev" x="'+cx+'" y="'+(h-pb+29+k*12)+'" text-anchor="middle">'+t.replace('Post: ','▲ ')+'</text>';});});
+ const step=Math.ceil(n/8),lab=n<=8||i%step===0||i===n-1;
+ if(n<=14||r.v>=Math.max(...D.map(z=>z.v))*0.6||i===n-1)g+='<text class="vl" x="'+cx+'" y="'+(y(r.v)-6)+'" text-anchor="middle">'+r.v+(r.partial?'*':'')+'</text>';
+ if(lab)g+='<text x="'+cx+'" y="'+(h-pb+14)+'" text-anchor="middle">'+(n<=8?dw(r.d)+' ':'')+md(r.d)+'</text>';
+ if(n<=8)(ev[r.d]||[]).forEach((t,k)=>{g+='<text class="ev" x="'+cx+'" y="'+(h-pb+29+k*12)+'" text-anchor="middle">'+t.replace('Post: ','▲ ')+'</text>';});else if(ev[r.d])g+='<text class="ev" x="'+cx+'" y="'+(h-pb+29)+'" text-anchor="middle"><title>'+ev[r.d].join(', ')+'</title>▲</text>';});
 g+='</svg>';$('lv-day').innerHTML=g;})();
 $('lv-h2').textContent='Biggest days: after the Ford vs Chevy post (45) and the outreach day (39)';
 // posts table
@@ -1088,5 +1089,5 @@ $('lv-h2').textContent='Biggest days: after the Ford vs Chevy post (45) and the 
 LV.posts.filter(p=>p.pv!=null).slice().reverse().forEach(p=>{t+='<tr'+(p.pv===mx?' class="top"':'')+'><td>'+md(p.d)+'</td><td>'+p.t+'</td><td class="n">'+fmt(p.imp)+'</td><td><span class="bar" style="width:'+Math.max(2,p.pv/mx*160)+'px"></span>'+p.pv+'</td><td class="n">'+p.fg+'</td></tr>'});
 t+='</tbody></table>';$('lv-posts').innerHTML=t;})();
 $('lv-h3').textContent='One post about a problem everyone has reached 37,577 people; posts about my own numbers reached under 750';
-$('lv-note').textContent='Source: LinkedIn Premium analytics, read '+new Date(LV.asof).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET. LinkedIn gives daily counts only for the last 7 days, so earlier weeks are weekly totals; a daily read keeps the day-by-day history from here on. Viewers are unique people per day or week. * = today, still counting. Applications from this ledger (data through Dec 11). Ledger filters do not apply to this page.';
+$('lv-note').textContent='Source: LinkedIn Premium analytics, read '+new Date(LV.asof).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET. LinkedIn keeps daily counts for only 7 days and has no daily history before that (checked the analytics pages, the viewer list and the full LinkedIn data export), so the daily chart starts Dec 9 and grows each day; the weekly chart covers the whole search from Nov 7. Viewers are unique people per day or week. * = today, still counting. Applications from this ledger (data through Dec 11). Ledger filters do not apply to this page.';
 }).catch(e=>{const h=document.getElementById('lv-head');if(h)h.textContent='LinkedIn data file did not load.'});})();</script>
