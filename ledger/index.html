@@ -608,7 +608,7 @@ body[data-p=resume2] .topbar .filters{display:none!important}body[data-p=resume2
     </section><section class="card ringc"><h2>Reply rate by method</h2><p class="note" id="hero-p"></p><div class="ring" id="ring" role="img"></div><div class="hs" id="hs"></div><span id="hero-pill" hidden></span></section></div>
 <div class="grid even ov-b"><section class="card" aria-labelledby="h-out">
       <h2 id="h-out">Active pipeline</h2>
-      <ul class="list"><li><span><b>NiSource</b> · Senior Data Analyst contract, interview Dec 15</span><span class="tag iv">Interview</span></li><li><span><b>Ursa Health</b> · Healthcare Data Solutions Architect, first round Dec 16</span><span class="tag iv">Interview</span></li><li><span><b>Gainwell Technologies</b> · Senior Manager, Business Analytics, prescreen Dec 16</span><span class="tag iv">Interview</span></li><li><span><b>Nationwide</b> · Consultant, Data Engineer, video screen Dec 16</span><span class="tag iv">Interview</span></li><li><span><b>Marzetti</b> · Data Architect, recruiter screen done Dec 9</span><span class="tag go">Waiting</span></li><li><span><b>Gifthealth</b> · Lead Data Analyst, interviewed Nov 19 (referral)</span><span class="tag go">Waiting</span></li></ul>
+      <ul class="list"><li><span><b>NiSource</b> · Senior Data Analyst contract, interview Dec 15</span><span class="tag iv">Interview</span></li><li><span><b>Ursa Health</b> · Healthcare Data Solutions Architect, first round Dec 16</span><span class="tag iv">Interview</span></li><li><span><b>Gainwell Technologies</b> · Senior Manager, Business Analytics, recruiter prescreen Dec 16</span><span class="tag go">Prescreen</span></li><li><span><b>Nationwide</b> · Consultant, Data Engineer, recruiter prescreen Dec 16</span><span class="tag go">Prescreen</span></li><li><span><b>Marzetti</b> · Data Architect, recruiter screen done Dec 9</span><span class="tag go">Waiting</span></li><li><span><b>Gifthealth</b> · Lead Data Analyst, interviewed Nov 19 (referral)</span><span class="tag go">Waiting</span></li></ul>
     </section><section class="card"><h2>Key takeaways</h2><ol class="find" id="c-top"></ol><p class="note" id="n-top"></p></section></div>
 </section>
 <section class="page" id="p-change" role="tabpanel" aria-labelledby="t-change" hidden>
@@ -909,7 +909,7 @@ function story(R){setTimeout(()=>methodTab(R),0);setTimeout(trimUI,0);const s=R.
   // top 3
   const T=[];if(ok(hand)&&ok(ph))T.push(['How I apply barely matters',`Hand-picked ${P(A(hand))} vs phone-app swipes ${P(A(ph))}: inside the margin of error. The resume I send shows the same.`]);
   if(p(7)!=null)T.push(['Answers come early or not at all',`${P(p(7))} reply within a week; only ${late} of ${a.length} replies took over two weeks.`]);
-  T.push(['One referral beat 1,110 cold applications','Cold applications: 5 interviews (0.5%). The one referral (Gifthealth) got an interview on its own.']);
+  T.push(['One referral beat 1,110 cold applications','Cold applications: 3 interviews (0.3%). The one referral (Gifthealth) got an interview on its own.']);
   $('#c-top').innerHTML=T.map(([b,x])=>`<li><b>${esc(b)}</b><span>${esc(x)}</span></li>`).join('');set('n-top','1 and 2 use applications at least a week old and follow the filters. 3 is as of Dec 4.')}
 function render(){badges(filt());const R=filt(),k=kpis(R);chips();bars($('#c-day'),R);hist($('#c-lag'),k.ans,k.avg,k.md);spdTiles(R);cum($('#c-cum'),R);silence(R);['at','ro'].forEach(x=>speed(R,x));lanes(R);
   document.querySelectorAll('[data-brk]').forEach(el=>brk(R,el.dataset.brk,el,document.querySelector(`[data-brn="${el.dataset.brk}"]`)));heat(R);where(R);postings(R);waiting(R);funnel(filt(true));story(R);repeatCo(R);document.querySelectorAll('.tk').forEach(t=>{const i=t.previousElementSibling;if(i&&i.classList.contains('tki'))i.hidden=!t.textContent.trim()});page=0;table();}
@@ -985,8 +985,8 @@ if(document.readyState!=='loading')setTimeout(go,50);else document.addEventListe
 (function(){const T={
 'Applications by day sent and outcome':'About 200 applications a week; nearly every answer is a rejection',
 'Reply rate by method':'How I apply does not change who answers',
-'Active pipeline':'Active pipeline: 4 interviews this week',
-'Cumulative reply rate by days since sending':'88% of answers arrive within 14 days',
+'Active pipeline':'Active pipeline: 2 interviews, 2 prescreens this week',
+'Cumulative reply rate by days since sending':'87% of answers arrive within 14 days',
 'Days to reply (replied applications)':'Half of all answers arrive within 5.3 days',
 'Reply rate by resume and sending method':'Which resume I send makes no real difference',
 'Reply rate by resume lane':'Leadership vs IC resume: inside the margin of error',
@@ -1016,7 +1016,7 @@ main.panel{background:rgba(255,255,255,.18)!important}
 </style>
 <script>
 (function(){function run(){document.querySelectorAll('section.page').forEach(p=>{if(p.id==='p-jobs'||p.id==='p-method'||p.querySelector('.ostrip'))return;const h=p.querySelector('.pgh');if(!h)return;const d=document.createElement('div');d.className='ostrip';
-d.innerHTML='<span class="lab">1,110 sent</span><div class="ob" role="img" aria-label="886 no reply, 219 rejected, 5 interviews"><i style="flex:886;background:#9aa3b5">886 no reply · 80%</i><i style="flex:219;background:#1e3a8a">219 rejected · 20%</i><i style="flex:12;background:#ea580c;padding:0" title="5 interviews"></i></div><span class="def2"><b>Reply rate</b> = share that got any email back (rejection or interview invite). <b>4 in 5 got no reply at all.</b> Orange = 5 interviews (0.5%).</span>';
+d.innerHTML='<span class="lab">1,110 sent</span><div class="ob" role="img" aria-label="888 no reply, 219 rejected, 3 interviews"><i style="flex:888;background:#9aa3b5">888 no reply · 80%</i><i style="flex:219;background:#1e3a8a">219 rejected · 20%</i><i style="flex:12;background:#ea580c;padding:0" title="3 interviews"></i></div><span class="def2"><b>Reply rate</b> = share that got any email back (rejection or interview invite). <b>4 in 5 got no reply at all.</b> Orange = 3 interviews (0.3%).</span>';
 h.after(d)})}
 document.addEventListener('DOMContentLoaded',()=>setTimeout(run,150));setTimeout(run,900);})();
 </script><style>#p-overview .pgh{display:grid!important;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;align-items:start}#p-overview .pgh>h2{grid-column:1;grid-row:1}#p-overview .pgh>.ans{grid-column:1;grid-row:2}#p-overview .pgh>.tile.domt{grid-column:2;grid-row:1/3;position:static!important;width:auto!important;display:grid!important;padding:8px 14px}
@@ -1040,7 +1040,7 @@ function fix(){const k=document.getElementById('kpis');if(!k)return;const p=docu
 const tiles=[...k.children];const f=re=>tiles.find(x=>re.test((x.querySelector('.th')||x).textContent));
 const dm=f(/Days on the market/);if(dm){const old=h.querySelector('.domt');if(old)old.remove();dm.classList.add('domt');h.appendChild(dm)}
 const add=(t,txt)=>{if(t&&!t.querySelector('.x3')){const d=document.createElement('div');d.className='x3';d.textContent=txt;t.appendChild(d)}};
-add(f(/Avg days to reply/),'88% of replies came within 14 days');add(f(/Interviews/),'SysLogic · Marzetti · Ursa Health · Nationwide · Gainwell')}
+add(f(/Avg days to reply/),'87% of replies came within 14 days');add(f(/Interviews/),'SysLogic · Marzetti · Ursa Health')}
 function init(){const k=document.getElementById('kpis');if(!k)return setTimeout(init,100);fix();new MutationObserver(()=>fix()).observe(k,{childList:true})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();</script><style id="short">@media(min-width:761px) and (max-height:860px){main.panel{overflow-y:auto!important}main.panel .page{height:auto!important;max-height:none!important;overflow:visible!important}main.panel .page .grid{flex:none!important;min-height:0}main.panel .page .card{min-height:240px}main.panel .fig,main.panel .fig.tall{min-height:190px!important}}</style>
 <script id="lv-js">(function(){
