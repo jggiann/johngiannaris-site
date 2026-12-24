@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23T05:58-05:00",
- "source": "LinkedIn Premium analytics, John's signed-in browser: /analytics/profile-views/ (Past 7 days = daily points; Past 90 days = weekly points) and /analytics/recruiter-views/ (weekly). LinkedIn's weekly buckets roll with the capture day: the label is the last day of the 7-day window ending today (Dec 23 bucket = Dec 17-23 = 98, matches the 7-day header). Weekly v/rv re-read on each capture and re-anchored to that day; apps = ledger applications for the week ending the day before (Sunday-ending weeks).",
+ "asof": "2026-12-24T05:58-05:00",
+ "source": "LinkedIn Premium analytics, John's signed-in browser: /analytics/profile-views/ (Past 7 days = daily points; Past 90 days = weekly points) and /analytics/recruiter-views/ (weekly). LinkedIn's weekly buckets roll with the capture day: the label is the last day of the 7-day window ending today (Dec 24 bucket = Dec 18-24 = 100, matches the 7-day header). Weekly v/rv re-read on each capture and re-anchored to that day; apps = ledger applications for the week ending the day before (Sunday-ending weeks).",
  "daily": [
   {
    "d": "2026-12-09",
@@ -60,45 +60,49 @@
   },
   {
    "d": "2026-12-23",
-   "v": 10,
+   "v": 19
+  },
+  {
+   "d": "2026-12-24",
+   "v": 3,
    "partial": true
   }
  ],
  "weekly": [
   {
-   "end": "2026-11-18",
-   "v": 15,
-   "rv": 0,
+   "end": "2026-11-19",
+   "v": 17,
+   "rv": 1,
    "apps": 41
   },
   {
-   "end": "2026-11-25",
-   "v": 7,
-   "rv": 1,
+   "end": "2026-11-26",
+   "v": 4,
+   "rv": 0,
    "apps": 186
   },
   {
-   "end": "2026-12-02",
-   "v": 19,
-   "rv": 10,
+   "end": "2026-12-03",
+   "v": 35,
+   "rv": 21,
    "apps": 261
   },
   {
-   "end": "2026-12-09",
-   "v": 63,
-   "rv": 25,
+   "end": "2026-12-10",
+   "v": 64,
+   "rv": 16,
    "apps": 180
   },
   {
-   "end": "2026-12-16",
-   "v": 135,
-   "rv": 16,
+   "end": "2026-12-17",
+   "v": 127,
+   "rv": 18,
    "apps": 192
   },
   {
-   "end": "2026-12-23",
-   "v": 98,
-   "rv": 4,
+   "end": "2026-12-24",
+   "v": 100,
+   "rv": 3,
    "apps": null,
    "partial": true
   }
@@ -120,28 +124,28 @@
   {
    "d": "2026-12-04",
    "t": "I turned every application into a live dashboard",
-   "imp": 771,
+   "imp": 772,
    "pv": 7,
    "fg": 0
   },
   {
    "d": "2026-12-09",
    "t": "Week 2 of treating my job search like a data project",
-   "imp": 305,
+   "imp": 306,
    "pv": 4,
    "fg": 1
   },
   {
    "d": "2026-12-10",
    "t": "Ford vs Chevy: a brand gap, not a skills gap",
-   "imp": 37638,
+   "imp": 37641,
    "pv": 43,
    "fg": 0
   },
   {
    "d": "2026-12-11",
    "t": "Employer Hiring Grade Card",
-   "imp": 506,
+   "imp": 511,
    "pv": 1,
    "fg": 0,
    "link_clicks": 2
@@ -149,16 +153,16 @@
   {
    "d": "2026-12-16",
    "t": "Order a pizza: candidate experience vs. pizza delivery",
-   "imp": 477,
+   "imp": 483,
    "pv": 0,
    "fg": 0
   },
   {
    "d": "2026-12-22",
    "t": "BREAKING: Someone on LinkedIn just announced that Power BI is dead",
-   "imp": 28656,
-   "pv": 59,
-   "fg": 9
+   "imp": 30574,
+   "pv": 63,
+   "fg": 10
   }
  ],
  "events": [
