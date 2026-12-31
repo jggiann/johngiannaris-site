@@ -1,0 +1,274 @@
+{
+ "asof": "2026-12-31T15:53Z",
+ "first": "2026-12-14",
+ "last": "2026-12-31",
+ "allrows": 36759,
+ "n": 9942,
+ "reposts": 3639,
+ "jobs": 6528,
+ "fresh": 3982,
+ "multi": 724,
+ "city_extra": 2612,
+ "us": 975,
+ "columbus": 26,
+ "days": [
+  {
+   "d": "2026-12-14",
+   "n": 647,
+   "re": 137
+  },
+  {
+   "d": "2026-12-15",
+   "n": 1065,
+   "re": 286
+  },
+  {
+   "d": "2026-12-16",
+   "n": 807,
+   "re": 258
+  },
+  {
+   "d": "2026-12-17",
+   "n": 988,
+   "re": 360
+  },
+  {
+   "d": "2026-12-18",
+   "n": 946,
+   "re": 366
+  },
+  {
+   "d": "2026-12-21",
+   "n": 1015,
+   "re": 143
+  },
+  {
+   "d": "2026-12-22",
+   "n": 902,
+   "re": 196
+  },
+  {
+   "d": "2026-12-23",
+   "n": 680,
+   "re": 278
+  },
+  {
+   "d": "2026-12-24",
+   "n": 520,
+   "re": 338
+  },
+  {
+   "d": "2026-12-25",
+   "n": 447,
+   "re": 387
+  },
+  {
+   "d": "2026-12-28",
+   "n": 604,
+   "re": 145
+  },
+  {
+   "d": "2026-12-29",
+   "n": 564,
+   "re": 250
+  },
+  {
+   "d": "2026-12-30",
+   "n": 655,
+   "re": 403
+  },
+  {
+   "d": "2026-12-31",
+   "n": 102,
+   "re": 92
+  }
+ ],
+ "companies": [
+  {
+   "c": "PwC",
+   "n": 652,
+   "jobs": 38,
+   "re": 10
+  },
+  {
+   "c": "Capital One",
+   "n": 259,
+   "jobs": 97,
+   "re": 229
+  },
+  {
+   "c": "EY",
+   "n": 216,
+   "jobs": 33,
+   "re": 205
+  },
+  {
+   "c": "BDO USA",
+   "n": 112,
+   "jobs": 2,
+   "re": 0
+  },
+  {
+   "c": "KPMG US",
+   "n": 97,
+   "jobs": 9,
+   "re": 12
+  },
+  {
+   "c": "Guidehouse",
+   "n": 96,
+   "jobs": 49,
+   "re": 47
+  },
+  {
+   "c": "HDR",
+   "n": 89,
+   "jobs": 3,
+   "re": 0
+  },
+  {
+   "c": "Slalom",
+   "n": 88,
+   "jobs": 9,
+   "re": 73
+  },
+  {
+   "c": "CenterWell Senior Primary Care",
+   "n": 82,
+   "jobs": 2,
+   "re": 82
+  },
+  {
+   "c": "IBM",
+   "n": 75,
+   "jobs": 26,
+   "re": 57
+  }
+ ],
+ "cities": [
+  {
+   "c": "EY",
+   "t": "SAP - Analytics - Senior - Consulting - Location OPEN",
+   "n": 76
+  },
+  {
+   "c": "HDR",
+   "t": "Director of Data Management",
+   "n": 70
+  },
+  {
+   "c": "PwC",
+   "t": "Applied AI Health Data Architect [Health Services- Provider]-Senior Manager",
+   "n": 61
+  },
+  {
+   "c": "BDO USA",
+   "t": "Manager, TAS Data Analytics",
+   "n": 59
+  },
+  {
+   "c": "PwC",
+   "t": "Data Strategy-Manager",
+   "n": 59
+  },
+  {
+   "c": "EY",
+   "t": "AID&E - Master Data Management (MDM) Senior - Tech Cons - Open Location",
+   "n": 59
+  },
+  {
+   "c": "PwC",
+   "t": "Applied AI Health Data System Engineer-Senior Manager",
+   "n": 56
+  },
+  {
+   "c": "BDO USA",
+   "t": "Managing Director, Quality Intelligence, Root Cause Analysis & Remediation",
+   "n": 53
+  }
+ ],
+ "words": [
+  [
+   "Data engineer",
+   1928
+  ],
+  [
+   "Data scientist or science",
+   1398
+  ],
+  [
+   "AI",
+   891
+  ],
+  [
+   "Architect",
+   865
+  ],
+  [
+   "BI or business intelligence",
+   638
+  ],
+  [
+   "SAP",
+   332
+  ],
+  [
+   "Governance",
+   183
+  ],
+  [
+   "Power BI",
+   141
+  ],
+  [
+   "AWS",
+   108
+  ],
+  [
+   "Databricks",
+   105
+  ],
+  [
+   "Snowflake",
+   101
+  ],
+  [
+   "Azure",
+   70
+  ]
+ ],
+ "places": [
+  [
+   "New York",
+   698
+  ],
+  [
+   "Chicago, IL",
+   265
+  ],
+  [
+   "San Francisco",
+   260
+  ],
+  [
+   "Atlanta, GA",
+   214
+  ],
+  [
+   "Boston, MA",
+   188
+  ],
+  [
+   "Dallas, TX",
+   187
+  ],
+  [
+   "McLean, VA",
+   185
+  ],
+  [
+   "Washington, DC",
+   179
+  ]
+ ]
+}
