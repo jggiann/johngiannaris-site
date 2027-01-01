@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-31T16:28Z",
+ "asof": "2027-01-01T10:56Z",
  "first": "2026-12-14",
  "last": "2026-12-31",
- "allrows": 36759,
- "n": 9942,
- "reposts": 3639,
- "jobs": 6528,
- "fresh": 3982,
- "multi": 724,
- "city_extra": 2612,
- "us": 975,
+ "allrows": 38542,
+ "n": 10351,
+ "reposts": 3882,
+ "jobs": 6758,
+ "fresh": 4068,
+ "multi": 766,
+ "city_extra": 2727,
+ "us": 1001,
  "columbus": 26,
  "days": [
   {
@@ -75,12 +75,12 @@
   {
    "d": "2026-12-30",
    "n": 655,
-   "re": 403
+   "re": 407
   },
   {
    "d": "2026-12-31",
-   "n": 102,
-   "re": 92
+   "n": 511,
+   "re": 331
   }
  ],
  "companies": [
@@ -92,15 +92,15 @@
   },
   {
    "c": "Capital One",
-   "n": 259,
-   "jobs": 97,
-   "re": 229
+   "n": 295,
+   "jobs": 108,
+   "re": 265
   },
   {
    "c": "EY",
-   "n": 216,
-   "jobs": 33,
-   "re": 205
+   "n": 231,
+   "jobs": 34,
+   "re": 220
   },
   {
    "c": "BDO USA",
@@ -127,6 +127,12 @@
    "re": 0
   },
   {
+   "c": "IBM",
+   "n": 89,
+   "jobs": 29,
+   "re": 71
+  },
+  {
    "c": "Slalom",
    "n": 88,
    "jobs": 9,
@@ -134,15 +140,9 @@
   },
   {
    "c": "CenterWell Senior Primary Care",
-   "n": 82,
-   "jobs": 2,
-   "re": 82
-  },
-  {
-   "c": "IBM",
-   "n": 75,
-   "jobs": 26,
-   "re": 57
+   "n": 83,
+   "jobs": 3,
+   "re": 83
   }
  ],
  "cities": [
@@ -155,6 +155,11 @@
    "c": "HDR",
    "t": "Director of Data Management",
    "n": 70
+  },
+  {
+   "c": "EY",
+   "t": "AID&E - Master Data Management (MDM) Senior - Tech Cons - Open Location",
+   "n": 68
   },
   {
    "c": "PwC",
@@ -172,11 +177,6 @@
    "n": 59
   },
   {
-   "c": "EY",
-   "t": "AID&E - Master Data Management (MDM) Senior - Tech Cons - Open Location",
-   "n": 59
-  },
-  {
    "c": "PwC",
    "t": "Applied AI Health Data System Engineer-Senior Manager",
    "n": 56
@@ -190,47 +190,47 @@
  "words": [
   [
    "Data engineer",
-   1928
+   2021
   ],
   [
    "Data scientist or science",
-   1398
+   1454
   ],
   [
    "AI",
-   891
+   922
   ],
   [
    "Architect",
-   865
+   887
   ],
   [
    "BI or business intelligence",
-   638
+   655
   ],
   [
    "SAP",
-   332
+   338
   ],
   [
    "Governance",
-   183
+   190
   ],
   [
    "Power BI",
-   141
+   145
+  ],
+  [
+   "Snowflake",
+   120
   ],
   [
    "AWS",
-   108
+   117
   ],
   [
    "Databricks",
    105
-  ],
-  [
-   "Snowflake",
-   101
   ],
   [
    "Azure",
@@ -240,35 +240,35 @@
  "places": [
   [
    "New York",
-   698
+   727
   ],
   [
    "Chicago, IL",
-   265
+   282
   ],
   [
    "San Francisco",
-   260
+   271
   ],
   [
    "Atlanta, GA",
-   214
+   217
   ],
   [
    "Boston, MA",
-   188
-  ],
-  [
-   "Dallas, TX",
-   187
+   198
   ],
   [
    "McLean, VA",
-   185
+   196
+  ],
+  [
+   "Dallas, TX",
+   192
   ],
   [
    "Washington, DC",
-   179
+   187
   ]
  ]
 }
